@@ -1,18 +1,130 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>BARISTA MENU</title>
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Barista Sweets &amp; Ice Cream - باريستا للحلويات والآيس كريم</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Hanken+Grotesk:wght@400;600&amp;family=Amiri:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-container": "#616363",
+                        "surface-container-low": "#f6f3f2",
+                        "surface-dim": "#dcd9d9",
+                        "surface-bright": "#fcf9f8",
+                        "on-tertiary-fixed-variant": "#484745",
+                        "error": "#ba1a1a",
+                        "primary": "#610000",
+                        "on-error": "#ffffff",
+                        "surface": "#fcf9f8",
+                        "error-container": "#ffdad6",
+                        "background": "#fcf9f8",
+                        "tertiary": "#2d2c2a",
+                        "inverse-surface": "#313030",
+                        "on-primary-fixed-variant": "#920703",
+                        "on-tertiary-fixed": "#1c1b1a",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#b52619",
+                        "secondary-container": "#dfe0e0",
+                        "outline-variant": "#e3beb8",
+                        "primary-container": "#8b0000",
+                        "tertiary-fixed-dim": "#c9c6c3",
+                        "on-primary-container": "#ff907f",
+                        "on-error-container": "#93000a",
+                        "tertiary-container": "#434240",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "primary-fixed": "#ffdad4",
+                        "surface-container": "#f0eded",
+                        "on-surface-variant": "#5a403c",
+                        "secondary-fixed": "#e2e2e2",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "surface-container-high": "#eae7e7",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#1c1b1b",
+                        "on-primary-fixed": "#410000",
+                        "secondary-fixed-dim": "#c6c6c7",
+                        "surface-variant": "#e5e2e1",
+                        "outline": "#8e706b",
+                        "on-tertiary-container": "#b1aeac",
+                        "secondary": "#5d5f5f",
+                        "surface-container-highest": "#e5e2e1",
+                        "primary-fixed-dim": "#ffb4a8",
+                        "on-background": "#1c1b1b",
+                        "inverse-on-surface": "#f3f0ef",
+                        "on-secondary-fixed-variant": "#454747",
+                        "inverse-primary": "#ffb4a8",
+                        "tertiary-fixed": "#e5e2df"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "margin-desktop": "64px",
+                        "margin-mobile": "20px",
+                        "base": "8px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Playfair Display", "Amiri", "serif"],
+                        "label-md": ["Hanken Grotesk", "sans-serif"],
+                        "headline-md": ["Playfair Display", "Amiri", "serif"],
+                        "display-lg-mobile": ["Playfair Display", "Amiri", "serif"],
+                        "headline-lg": ["Playfair Display", "Amiri", "serif"],
+                        "body-md": ["Hanken Grotesk", "sans-serif"],
+                        "body-lg": ["Hanken Grotesk", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #fcf9f8;
+            color: #1c1b1b;
+            font-family: 'Hanken Grotesk', sans-serif;
+        }
+        .arabic-font {
+            font-family: 'Amiri', serif;
+        }
+        /* Custom scrollbar for horizontal product list */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background">
+<!-- TopAppBar -->
+<header class="bg-surface sticky top-0 z-50 border-b border-outline-variant">
+<div class="flex justify-between items-center w-full px-margin-mobile py-4 max-w-container-max mx-auto">
+<button class="text-primary active:scale-95 transition-all">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div class="flex flex-col items-center">
+<img alt="Barista Logo" class="h-12 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPywajBy8RtO124HIj_bGVA9Wn__v5Qk25gu6A_WuC70tbjViKEo5rZ61Fx6KVhOtmzfcCRmSdO247XXDvGVwkqKVXW9s5OlJpHGQtNtjkoqJMNEPmlHRftcJFZpZsTNSrgCVIxMZCZv1KMY81TF8_KQFAcMZ6RVelQ2cC-qbSOKorLdXn2R21ZbiICpVuu7qkawqKBJaaYjGra70jyuk_3R2meFG0qpFUP5jQzMgZBkNcLF2aPuLx8JoCcFE-0GTr-ubjA5Pp8R6u"/>
+</div>
+<button class="text-primary active:scale-95 transition-all">
+</button>
+</div>
+</header>
 
-  <!-- GOOGLE FONT -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-
-  <!-- FONT AWESOME -->
-  <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
 
   <style>
 
@@ -65,8 +177,8 @@
 
     .hero{
       position:relative;
-      height:300px;
-      border-radius:30px;
+      height:500px;
+      border-radius:35px;
       overflow:hidden;
       margin-bottom:60px;
       box-shadow:0 25px 60px rgba(0,0,0,.5);
@@ -158,8 +270,8 @@
 
     .cards{
       display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-      gap:20px;
+      grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+      gap:30px;
     }
 
     /* CARD */
@@ -274,35 +386,32 @@
         opacity:1;
       }
     }
-@media (max-width:768px){
 
-  .cards{
-    grid-template-columns:1fr;
-    gap:15px;
-  }
+    /* MOBILE */
 
-  .card img{
-    height:180px;
-  }
+    @media(max-width:768px){
 
-  .hero h1{
-    font-size:32px;
-  }
+      .hero{
+        height:350px;
+      }
 
-  .hero p{
-    font-size:16px;
-  }
+      .overlay{
+        padding:35px;
+      }
 
-  nav{
-    flex-direction:column;
-    gap:15px;
-  }
+      .overlay h1{
+        font-size:42px;
+      }
 
-  section{
-    padding:40px 20px;
-  }
+      .overlay p{
+        font-size:16px;
+      }
 
-}
+      .section-title{
+        font-size:28px;
+      }
+
+    }
 
 
 
@@ -416,12 +525,12 @@ padding:10px;
 }
 
 .hero{
-height:100vh;
+height:220px;
 border-radius:20px;
 }
 
 .hero img{
-width:70%;
+width:100%;
 height:100%;
 object-fit:cover;
 }
@@ -520,6 +629,67 @@ font-weight:bold;
 }
 
 
+body{
+  background:#0f0f0f;
+  font-family:sans-serif;
+}
+
+
+.location-card{
+  background:linear-gradient(145deg,#1a1a1a,#111);
+  border-radius:24px;
+  padding:18px;
+  display:flex;
+  align-items:center;
+  gap:15px;
+  box-shadow:0 8px 30px rgba(0,0,0,0.4);
+}
+
+.location-icon{
+  width:60px;
+  height:60px;
+  border-radius:18px;
+  background:#d4a762;
+  color:#000;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:24px;
+  flex-shrink:0;
+}
+
+.location-text h3{
+  color:#fff;
+  margin:0 0 6px;
+  font-size:18px;
+}
+
+.location-text p{
+  color:#bdbdbd;
+  margin:0;
+  line-height:1.7;
+  font-size:14px;
+}
+
+/* MAP */
+.map-box{
+  padding:0 20px 40px;
+  background:#0f0f0f;
+}
+
+.map-box iframe{
+  width:100%;
+  height:260px;
+  border:none;
+  border-radius:24px;
+  overflow:hidden;
+  box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+
+
+
+
 
   </style>
 
@@ -534,19 +704,29 @@ font-weight:bold;
 
 <body>
 
+<!-- Hero Section -->
+<section class="relative w-full h-[85vh] overflow-hidden">
+<div class="absolute inset-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="A luxurious, high-end editorial food photograph of a decadent molten chocolate lava cake. The cake is centered on a minimalist white ceramic plate, with rich chocolate sauce oozing out onto a pristine surface. The lighting is soft and dramatic, emphasizing textures of the warm cake and the glossy sauce. The background is a sophisticated deep burgundy red, creating a premium artisanal dessert atmosphere consistent with an upscale gelateria." style="background-image:
+ url('https://lh3.googleusercontent.com/aida-public/AB6AXuCqgjK18E1k2UtC1_SFERlluuI32DsbkQB6vRi08vu8D6MRTqhGAXoIAOPkNAsxwH6yw3iz6jdNVua_xO3ReP7K2H0oc9lZumythMXYEyIDOsZczYuMyVuM49fcThtpl7VPYeznR4gpWbgN4X4RMv98dLf2kPvNwpQkpWEexi7LK35gQwQZr2WnO4p4WlKg13eCVkBuCa-_SXHT5wLvuLzx9n9CRH61ka-7j7xCIiypOcsTUuwGq7QOFTEe07s36edNAGRQvAh-cVOH')"></div>
+<div class="absolute inset-0 bg-black/30"></div>
+</div>
+<div class="relative z-10 h-full flex flex-col justify-center items-center text-center px-margin-mobile">
+<h1 class="font-display-lg-mobile text-display-lg-mobile text-white mb-8 arabic-font leading-tight">
+                عالم من السعادة<br/>في كل لقمة
+            </h1>
+<p class="font-body-lg text-white/90 mb-10 max-w-xs leading-relaxed arabic-font">
+                نقدم لكم أفخر أنواع الحلويات والآيس كريم المصنوعة يدوياً بكل حب وإتقان لتناسب ذوقكم الرفيع.
+            </p>
+<button class="bg-primary text-white font-label-md px-12 py-4 rounded-lg tracking-widest hover:bg-primary-container transition-all active:scale-95 uppercase shadow-lg">
+                اكتشف المنيو
+            </button>
+</div>
+</section>
+
+
   <div class="container">
 
-    <!-- HERO -->
-
-    <div class="hero">
-<img alt="Barista Cafe Logo" class="w-14 h-14 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPywajBy8RtO124HIj_bGVA9Wn__v5Qk25gu6A_WuC70tbjViKEo5rZ61Fx6KVhOtmzfcCRmSdO247XXDvGVwkqKVXW9s5OlJpHGQtNtjkoqJMNEPmlHRftcJFZpZsTNSrgCVIxMZCZv1KMY81TF8_KQFAcMZ6RVelQ2cC-qbSOKorLdXn2R21ZbiICpVuu7qkawqKBJaaYjGra70jyuk_3R2meFG0qpFUP5jQzMgZBkNcLF2aPuLx8JoCcFE-0GTr-ubjA5Pp8R6u">
-  
-      <div class="overlay">
-        <h1>BARISTA MENU</h1>
-        <p>أفضل الحلويات والمشروبات والآيس كريم</p>
-      </div>
-
-    </div>
 
     <!-- SEARCH -->
 
@@ -3495,6 +3675,21 @@ font-weight:bold;
 
 
 
+
+
+<!-- MAP -->
+<div class="map-box">
+  <iframe
+    src="https://www.google.com/maps?q=30.5085,47.7804&hl=ar&z=17&output=embed"
+    allowfullscreen=""
+    loading="lazy">
+  </iframe>
+</div>
+
+
+
+
+
 <!-- أيقونات -->
 <link rel="stylesheet"
 href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -3552,102 +3747,26 @@ body{
     </div>
 
     <!-- السوشيال -->
+    <div class="social-icons">
 
+        <a href="https://facebook.com" target="_blank">
+            <i class="fa-brands fa-facebook-f"></i>
+        </a>
 
-  <!-- CONTACT BUTTONS -->
-  <div class="contact-bar">
-    <a href="https://wa.me/9647746858111?utm_source=chatgpt.com" target="_blank" class="contact-btn whatsapp">
-      <i class="fa-brands fa-whatsapp"></i>
-    </a>  
+        <a href="https://www.instagram.com/barista_cake_icecream?igsh=MTgxemQyaWJ3bm56cg==" target="_blank">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
 
+        <a href="https://wa.me/9647746858111?utm_source=chatgpt.com" target="_blank">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
 
-    <a href="https://www.instagram.com/barista_cake_icecream?igsh=MTgxemQyaWJ3bm56cg==" target="_blank" class="contact-btn instagram">
-      <i class="fa-brands fa-instagram"></i>
-    </a>  
+    </div>
 
-
-
-    <a href="https://wa.me/9647746858111?utm_source=chatgpt.com" class="contact-btn phone">
-      <i class="fa-solid fa-phone"></i>
-    </a>  
-
-
-
-    <a href="https://facebook.com/barista" target="_blank" class="contact-btn facebook">
-      <i class="fa-brands fa-facebook-f"></i>
-    </a>
-  
-  </div>
 </div>
 
 
-<style>
-.top-bar{
-    background:#0f0f0f;
-    color:white;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:10px 20px;
-}
 
-.location-bar{
-    width:100%;
-    background:#000;
-    color:#fff;
-    text-align:center;
-    padding:12px;
-    font-size:18px;
-    font-weight:bold;
-}
-
-.map-container{
-    width:100%;
-    overflow:hidden;
-    border-top:3px solid #000;
-}
-</style>
-<div class="pt-8 border-t border-tertiary-container flex flex-col md:flex-row justify-between items-center gap-4">
-<p class="font-body-md text-tertiary-fixed-dim text-sm arabic-font">
-                    © 2026 باريستا للحلويات والآيس كريم. جميع الحقوق محفوظة.
-                </p>
-<div class="flex gap-6">
-<span class="text-tertiary-fixed-dim text-sm arabic-font">سياسة الخصوصية</span>
-<span class="text-tertiary-fixed-dim text-sm arabic-font">الشروط والأحكام</span>
-</div>
-</div>
-</div>
-</footer>
-<!-- Back to top micro-interaction -->
-<button class="fixed bottom-8 left-8 bg-primary text-white w-12 h-12 rounded-full shadow-2xl opacity-0 translate-y-10 transition-all duration-300 z-50 flex items-center justify-center" id="backToTop">
-<span class="material-symbols-outlined">arrow_upward</span>
-</button>
-<script>
-        // Scroll interaction for Back to Top button
-        const backToTopBtn = document.getElementById('backToTop');
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 500) {
-                backToTopBtn.classList.remove('opacity-0', 'translate-y-10');
-                backToTopBtn.classList.add('opacity-100', 'translate-y-0');
-            } else {
-                backToTopBtn.classList.add('opacity-0', 'translate-y-10');
-                backToTopBtn.classList.remove('opacity-100', 'translate-y-0');
-            }
-        });
-
-        backToTopBtn.addEventListener('click', () => {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
-
-        // Simple parallax effect for hero
-        window.addEventListener('scroll', () => {
-            const scrolled = window.pageYOffset;
-            const heroBg = document.querySelector('[data-alt*="molten chocolate"]');
-            if (heroBg) {
-                heroBg.style.transform = `translateY(${scrolled * 0.4}px)`;
-            }
-        });
-    </script>
 </body></html>
 
 
