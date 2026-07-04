@@ -4,7 +4,6 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-
   <title>BARISTA MENU</title>
 
   <!-- GOOGLE FONT -->
@@ -66,8 +65,8 @@
 
     .hero{
       position:relative;
-      height:500px;
-      border-radius:35px;
+      height:300px;
+      border-radius:30px;
       overflow:hidden;
       margin-bottom:60px;
       box-shadow:0 25px 60px rgba(0,0,0,.5);
@@ -275,32 +274,35 @@
         opacity:1;
       }
     }
+@media (max-width:768px){
 
-    /* MOBILE */
+  .cards{
+    grid-template-columns:1fr;
+    gap:15px;
+  }
 
-    @media(max-width:768px){
+  .card img{
+    height:180px;
+  }
 
-      .hero{
-        height:350px;
-      }
+  .hero h1{
+    font-size:32px;
+  }
 
-      .overlay{
-        padding:35px;
-      }
+  .hero p{
+    font-size:16px;
+  }
 
-      .overlay h1{
-        font-size:42px;
-      }
+  nav{
+    flex-direction:column;
+    gap:15px;
+  }
 
-      .overlay p{
-        font-size:16px;
-      }
+  section{
+    padding:40px 20px;
+  }
 
-      .section-title{
-        font-size:28px;
-      }
-
-    }
+}
 
 
 
@@ -414,12 +416,12 @@ padding:10px;
 }
 
 .hero{
-height:220px;
+height:100vh;
 border-radius:20px;
 }
 
 .hero img{
-width:100%;
+width:70%;
 height:100%;
 object-fit:cover;
 }
@@ -519,18 +521,6 @@ font-weight:bold;
 
 
 
-.logo{
-  width: 70px;
-  height: 70px;
-  object-fit: contain;
-}
-
-.logo{
-  width: 70px;
-  height: 70px;
-  object-fit: cover;
-  border-radius: 50%;
-}
   </style>
 
 
@@ -3588,11 +3578,19 @@ body{
     </a>
   
   </div>
-
 </div>
 
-</div>
+
 <style>
+.top-bar{
+    background:#0f0f0f;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 20px;
+}
+
 .location-bar{
     width:100%;
     background:#000;
